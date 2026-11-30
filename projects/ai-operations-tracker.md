@@ -1,65 +1,33 @@
-# AI-Assisted Operations Tracker
+# AI-assisted Operations Tracker
+
+**Status:** Functional workflow prototype undergoing refinement. AI-based extraction and routing are future enhancements, not deployed capabilities.
 
 ## Problem
 
-Operational teams often receive requests through channels such as email where information is unstructured.
+Requests arrive through multiple communication channels. Without a common case model, ownership, follow-up and visibility depend on individual memory.
 
-As volume grows, several problems emerge:
+## My contribution and iterations
 
-- Requests can be missed.
-- Ownership is unclear.
-- Threads become fragmented.
-- Information must be manually extracted.
-- Status tracking becomes difficult.
-- Follow-up depends on individual memory.
-- Management lacks reliable operational visibility.
+I defined the problem and designed a centralized request-tracking workflow. An initial spreadsheet-based solution did not meet user expectations. I evolved the design into a Google Apps Script-based Kanban interface with received, in-progress and completed states. The functional prototype still requires refinement; adoption and impact have not been quantified.
 
-## Design Question
+## Generalized case model
 
-How might we transform unstructured incoming requests into structured operational cases without adding administrative work for the team?
+Case identifier, source, request category, owner, status, relevant context, next action and follow-up state.
 
-## Initial Solution
+```mermaid
+flowchart LR
+    A[Incoming request] --> B[Structured case]
+    B --> C[Owner and status]
+    C --> D[Follow-up]
+    D --> E[Operational visibility]
+```
 
-The first version of the system converts incoming requests into traceable cases.
+## AI roadmap (proposed)
 
-Each case can contain:
+Explore extracting structured information, recommending classifications, detecting missing context and surfacing stalled cases. Keep consequential routing and decisions under human control until quality and risk are understood.
 
-- Unique case ID
-- Source
-- Request type
-- Responsible owner
-- Creation date
-- Current status
-- Relevant information
-- Conversation thread
-- Required actions
-- Follow-up state
+## Evaluation plan (proposed)
 
-## Workflow
+Compare against the existing process using overdue requests, resolution time, missed follow-ups, manual effort and user adoption. For AI-assisted classification, evaluate accuracy, abstention behavior, correction effort and cost on synthetic or authorized test cases.
 
-```text
-Incoming request
-       |
-       v
-Thread detection
-       |
-       v
-Information extraction
-       |
-       v
-Case creation
-       |
-       v
-Classification
-       |
-       v
-Owner assignment
-       |
-       v
-Status tracking
-       |
-       v
-Follow-up
-       |
-       v
-Operational reporting
+No internal source code, messages, customer information or operational volumes are published.
