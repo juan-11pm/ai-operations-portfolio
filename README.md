@@ -11,7 +11,7 @@ My background combines industrial engineering, entrepreneurship and strategic in
 | Project | What it demonstrates | Maturity |
 | --- | --- | --- |
 | [MIDAS — AI-assisted product discovery](projects/midas.md) | LLM orchestration, structured output, validation, persistence and human decisions | Functional personal prototype |
-| [Operating Intelligence Platform](projects/operating-intelligence-platform.md) | Product ownership, AI-assisted development, data quality and human review | Internal product in development |
+| [Operating Intelligence Platform — IFP OS](projects/operating-intelligence-platform.md) | Deterministic data services, human approval, and a proposed AI architecture with task routing, retrieval, bounded workflows and evaluation | Internal product in development; AI architecture proposal |
 | [AI-assisted Operations Tracker](projects/ai-operations-tracker.md) | Workflow design, rapid prototyping, iteration and automation | Functional prototype in refinement; AI features proposed |
 | [Enterprise AI Assistant](projects/enterprise-ai-assistant.md) | User discovery and knowledge curation for an engineering-built assistant | Product contribution |
 | [KPI & Performance Management](projects/performance-management.md) | Business strategy, product analytics and operating-model design | Business design case |
